@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Md. Mostafizur Rahman - Flutter App Developer with 4+ Years Experience">
+    <title>Md. Mostafizur Rahman | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Controls -->
+    <div class="top-controls">
+        <a href="File/Mostafizur Rahman - Flutter.pdf" download="Mostafizur_Rahman_CV.pdf" id="download-cv-btn" class="download-btn">
+            <i class="fas fa-download"></i> <span class="download-text">Download CV</span>
+        </a>
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+            <i class="fas fa-sun"></i>
+        </button>
+    </div>
+
+    <!-- Canvas for background animation -->
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="container">
+        <header class="hero section fade-in">
+            <h1 class="name">Md. Mostafizur <span>Rahman</span></h1>
+            <h2 class="title">Flutter App Developer <span class="highlight">| 4+ Years Experience</span></h2>
+            <div class="contact-info">
+                <a href="mailto:mostafizur15.8001@gmail.com" class="contact-item"><i class="fas fa-envelope"></i> mostafizur15.8001@gmail.com</a>
+                <span class="separator">|</span>
+                <span class="contact-item"><i class="fas fa-phone"></i> +880 1723063565</span>
+                <span class="separator hide-mobile">|</span>
+                <span class="contact-item"><i class="fas fa-map-marker-alt"></i> Mirpur DOHS, Dhaka-1216</span>
+                <span class="separator">|</span>
+                <a href="#" class="contact-item"><i class="fab fa-linkedin"></i> Linkedin: Mostafizur Rahman</a>
+            </div>
+        </header>
+
+        <main>
+            <section class="experience section">
+                <h3 class="section-title fade-in">Professional Experience</h3>
+                
+                <div class="experience-card glass fade-in slide-up">
+                    <div class="card-header">
+                        <h4>Software Engineer (App Developer - Grade I) at 6amTech</h4>
+                        <div class="timeline">
+                            <div class="role"><span>Software Engineer - (Grade I)</span> <span class="date">| Feb 2024 – Present</span></div>
+                            <div class="role"><span>Junior Software Engineer</span> <span class="date">| Aug 2022 – Jan 2024</span></div>
+                            <div class="role"><span>Intern</span> <span class="date">| Jun 2022 – Jul 2022</span></div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h5>Key Responsibilities & Achievements:</h5>
+                        <ul>
+                            <li>Developed and maintained large-scale Flutter applications (digital wallet, ride-sharing, eCommerce, and service platforms) with scalable and reusable UI components.</li>
+                            <li>Integrated RESTful APIs with Laravel backends and contributed to CodeCanyon products, including customization and feature enhancements for global clients.</li>
+                            <li>Improved app performance, stability, and code quality through debugging, optimization, and best practices.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="experience-card glass fade-in slide-up">
+                    <div class="card-header">
+                        <h4>Mobile Application Development Intern at Excel IT AI</h4>
+                        <div class="timeline">
+                            <div class="role"><span>Intern</span> <span class="date">| Apr 2022 – May 2022</span></div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li>Assisted in developing mobile applications using Flutter</li>
+                            <li>Learned and implemented real-world development workflows and API integration</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section class="education section">
+                <h3 class="section-title fade-in">Education</h3>
+                <div class="education-grid">
+                    <div class="education-card glass fade-in slide-up">
+                        <h4>B.Sc. in Computer Science and Engineering</h4>
+                        <p class="institution">Daffodil International University (DIU)</p>
+                        <p class="details"><i class="fas fa-calendar-alt"></i> 2016 – 2020</p>
+                        <p class="details"><i class="fas fa-graduation-cap"></i> CGPA: 3.81/4.0</p>
+                    </div>
+                    <div class="education-card glass fade-in slide-up">
+                        <h4>Higher Secondary Certificate (HSC)</h4>
+                        <p class="institution">Govt. Shaheed Bulbul College, Pabna</p>
+                        <p class="details"><i class="fas fa-calendar-alt"></i> 2014</p>
+                        <p class="details"><i class="fas fa-graduation-cap"></i> GPA: 5.00/5.0</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section class="skills section">
+                <h3 class="section-title fade-in">Skills</h3>
+                <div class="skills-grid">
+                    <div class="skill-category glass fade-in slide-up">
+                        <h4>Languages</h4>
+                        <p>Dart, C, C++, Java, Python</p>
+                    </div>
+                    <div class="skill-category glass fade-in slide-up">
+                        <h4>Frameworks & Tools</h4>
+                        <p>Flutter, Flutter Web</p>
+                    </div>
+                    <div class="skill-category glass fade-in slide-up">
+                        <h4>State Management</h4>
+                        <p>GetX, Provider, Bloc</p>
+                    </div>
+                    <div class="skill-category glass fade-in slide-up">
+                        <h4>Publishing</h4>
+                        <p>Play Store and App Store App Publishing</p>
+                    </div>
+                    <div class="skill-category glass fade-in slide-up">
+                        <h4>Features</h4>
+                        <p>Map Integration, ML Kit, Biometric Authentication</p>
+                    </div>
+                    <div class="skill-category glass fade-in slide-up">
+                        <h4>Design</h4>
+                        <p>Responsive UI, Figma-based Design</p>
+                    </div>
+                    <div class="skill-category glass fade-in slide-up">
+                        <h4>Other Expertise</h4>
+                        <p>Claude code, Vibe Coding, MCP Server, n8n</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Certifications Section -->
+            <section class="certifications section">
+                <h3 class="section-title fade-in">Certifications & Achievements</h3>
+                <div class="glass fade-in slide-up p-2">
+                    <ul class="cert-list">
+                        <li><strong>Complete Android Development Course</strong> – BITM</li>
+                        <li><strong>100 Days Code Challenge</strong> – FreeCodeCamp</li>
+                        <li>Participated in multiple online programming contests.</li>
+                        <li>Solved <strong>150+</strong> programming problems.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section class="projects section">
+                <h3 class="section-title fade-in">Projects</h3>
+                
+                <div class="project-card glass fade-in slide-up">
+                    <div class="card-header">
+                        <h4>6Cash – Digital Wallet Application</h4>
+                        <a href="https://6amtech.com/6cash" target="_blank" class="demo-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li>Developed a scalable digital wallet platform using Flutter and Laravel with multi-role support (User, Agent, Admin).</li>
+                            <li>Implemented core financial features including money transfer, cash-in/out, transaction history, and secure authentication.</li>
+                            <li>Delivered and maintained as a commercial CodeCanyon product, including admin panel management and client customizations.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card glass fade-in slide-up">
+                    <div class="card-header">
+                        <h4>Demandium – Multi Provider On-Demand Service Marketplace Platform</h4>
+                        <a href="https://demandium.app" target="_blank" class="demo-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li>Developed a multi-provider on-demand service marketplace (Demandium) using Flutter (mobile/web) and Laravel (backend/admin panel).</li>
+                            <li>Implemented a multi-vendor system with full service lifecycle, supporting Admin, Provider, Serviceman, and Customer roles.</li>
+                            <li>Built a scalable SaaS architecture with payment integration, wallet, coupons, referral system, analytics dashboard, and zone-based service management.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card glass fade-in slide-up">
+                    <div class="card-header">
+                        <h4>DriveMond – Ride Sharing & Parcel Delivery Platform</h4>
+                        <a href="https://drivemond.app" target="_blank" class="demo-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li>Worked on a multi-service ride sharing and parcel delivery platform (DriveMond) using Flutter (mobile apps) and Laravel (backend/admin panel).</li>
+                            <li>Implemented end-to-end ride and parcel management system, including booking, bidding, scheduling, tracking, and delivery workflows.</li>
+                            <li>Integrated real-time features such as driver tracking, in-app chat, notifications, wallet, and payment systems for seamless user experience.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card glass fade-in slide-up">
+                    <div class="card-header">
+                        <h4>6amMart – Multi-Vendor E-commerce & Delivery Marketplace Platform</h4>
+                        <a href="https://6ammart.app" target="_blank" class="demo-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li>Worked on a multi-vendor SaaS marketplace (6amMart) using Flutter (apps/web) and Laravel (backend/admin).</li>
+                            <li>Built order management system for multiple services (food, grocery, pharmacy, eCommerce) with real-time tracking.</li>
+                            <li>Developed a scalable multi-role system with wallet, coupons, promotions, and analytics.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card glass fade-in slide-up">
+                    <div class="card-header">
+                        <h4>StackFood – Multi-Restaurant Food Delivery Platform</h4>
+                        <a href="https://stackfood.app" target="_blank" class="demo-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li>Worked on a multi-restaurant food delivery SaaS platform (StackFood) using Flutter (apps/web) and Laravel (backend/admin panel).</li>
+                            <li>Built a complete food ordering and delivery system with real-time tracking, zone management, and order lifecycle.</li>
+                            <li>Developed a scalable multi-role system with wallet, coupons, subscriptions, campaigns, and analytics.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Md. Mostafizur Rahman. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
